@@ -28,7 +28,7 @@ const INBOX_HEADERS = ['approve', 'name', 'email', 'company', 'city', 'segment',
 const INBOX_FIELDS = ['name', 'email', 'company', 'city', 'segment', 'instagram', 'website'];
 const TEMPLATE_HEADERS = ['segment', 'step', 'label', 'wait days', 'subject', 'body'];
 const LOG_HEADERS = ['time', 'email', 'segment', 'step', 'label'];
-const SEGMENTS = ['planner', 'corporate', 'residential', 'fitness'];
+const SEGMENTS = ['planner', 'corporate', 'residential', 'fitness', 'medical'];
 const STOPPED = ['replied', 'done', 'bounced', 'paused', 'duplicate', 'error'];
 
 // ---------- menu ----------
@@ -514,4 +514,15 @@ const DEFAULT_TEMPLATES = [
     'hey {{company}}!\n\n**members remember how a studio makes them feel**, not just the workout. love what you\'re doing with {{detail}}.\n\ni\'m with **Cart Caddies, a luxury party cart**, and i\'d love to talk about giving {{company}}\'s members **a moment they\'ll actually post about**.\n\nwould you be open to a **quick chat** about what that could look like?'],
   ['fitness', 2, 'follow-up 1', 5, '',
     'hey {{company}},\n\nbumping this up in case it got buried.\n\nstill love what you\'re doing with {{detail}}. happy to **chat or send a quick overview**, whichever is easier for you.'],
+
+  // medical: dentist and doctor offices (contact = office manager / practice manager). staff-event offers only:
+  // no health claims, nothing about patients, no prices, no dates. do not guess email addresses.
+  ['medical', 1, 'intro', 0, 'a party cart for {{company}}\'s next staff event',
+    'hi {{name}},\n\n**most staff appreciation days are a sheet cake and a group email.** saw {{detail}} and figured {{company}}\'s next one could be different.\n\nCart Caddies is a **luxury party cart that comes right to your office**, and it adds **zero planning** to your plate.\n\nwant me to send over a **quick overview** for your next staff appreciation day, holiday event or office open house?'],
+  ['medical', 2, 'follow-up 1', 2, '',
+    'hi {{name}},\n\nbumping this up in case it got buried.\n\nhappy to send a **short overview** of how the party cart works for a staff event at {{company}}. want it?'],
+  ['medical', 3, 'follow-up 2', 3, '',
+    'hi {{name}},\n\none more thought: the cart comes to you, so there\'s **nothing to set up** and **no pulling your team away from the day**. it works for a staff appreciation day, a holiday event or an office open house.\n\nopen to a **quick overview**?\n\nif you\'d rather not hear from me, just reply **stop** and i won\'t email again.'],
+  ['medical', 4, 'close', 4, '',
+    'hi {{name}},\n\nlast note from me. i won\'t keep filling your inbox.\n\nif a party cart sounds right for a future {{company}} event, **just reply here** and we\'ll take it from there.\n\nif you\'d rather not hear from me, just reply **stop** and i won\'t email again.'],
 ];
