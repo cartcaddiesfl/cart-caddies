@@ -18,7 +18,7 @@ const CONFIG = {
   WEEKDAYS_ONLY: true,
   DAILY_CAP: 20,        // max emails per day across all leads
   SENDER_NAME: 'Cart Caddies',
-  SIGNATURE: '**cart caddies team**\ncartcaddiesfl@gmail.com · cartcaddiesfl.com',
+  SIGNATURE: '**cart caddies team**\ncartcaddiesfl@gmail.com · cartcaddiesfl.com\n1314 E Las Olas Blvd #2040, Fort Lauderdale, FL 33301',
 };
 
 const LEAD_HEADERS = ['ready', 'email', 'name', 'company', 'city', 'segment', 'detail',
