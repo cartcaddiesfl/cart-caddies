@@ -28,6 +28,7 @@ description: Change, rotate or add the Google Maps search phrases used by the Ca
 - contains `planner` -> `planner`
 - contains `apartment` -> `residential`
 - contains `pilates`, `barre`, `cycl`, `gym`, `fitness` or `yoga` -> `fitness`
+- contains `dental`, `dentist`, `orthodont`, `medical`, `dermatolog`, `doctor` or `physician` -> `medical`
 - anything else -> blank (the user must set the segment by hand)
 
 Name phrases so they match one of these. A brand-new segment needs three edits: module 3's expression, `SEGMENTS` and the templates in `outreach/Code.gs`, and a fresh Apps Script paste by the user.
@@ -42,6 +43,7 @@ Format: `<business type> in <city> FL`
 - **Planners:** wedding planner, luxury wedding planner, event planner, corporate event planner, event design company
 - **Luxury residential:** luxury apartments, luxury high-rise apartments, luxury waterfront apartments
 - **Boutique fitness:** pilates studio, reformer pilates studio, barre studio, indoor cycling studio, boutique fitness studio, boutique gym, yoga studio
+- **Medical (dentist and doctor offices):** dental office, orthodontist, medical group, dermatology practice, pediatric dentist, cosmetic dentist, plastic surgery practice. Skip hospital systems that appear under "medical group" (no single person to reach).
 
 Neighborhoods also work and avoid overlap between cities: "Las Olas", "Victoria Park", "Downtown Delray", "CityPlace".
 
@@ -50,6 +52,7 @@ Neighborhoods also work and avoid overlap between cities: "Las Olas", "Victoria 
 - **Corporate HR contacts are not scrapable.** Google Maps has no HR names. They come from LinkedIn by hand.
 - **Fitness studios are hand-picked.** The owner chooses studios and sets promo terms per studio before ticking "ready" in the leads tab. Scraped fitness rows are candidates only, and nothing sends until the user approves.
 - **Skip big-box gyms.** Use "boutique" wording for gyms.
+- **Medical offices:** no health claims and nothing about patients. Offers are staff appreciation, holiday events and open houses. Use a public email when one exists and never guess an address.
 - **Never include prices, event dates, wizard zen, CBD or hemp wording.** Search phrases are only business types and places.
 ## Duplicate protection
 
